@@ -1,6 +1,6 @@
 # Awesome AI Hacking Tools
 
-AI agents, MCP servers and skills for security testing: pentesting, networks, OSINT, social engineering, web, apps, malware, hardware and defense.
+AI agents, MCP servers and skills for security testing: pentesting, networks, OSINT, social engineering, reverse engineering, web, apps, malware, hardware and defense.
 
 > [!WARNING]
 > Use these tools only on systems you own or have written permission to test.
