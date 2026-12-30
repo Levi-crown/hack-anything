@@ -1,6 +1,6 @@
 # Awesome AI Hacking Tools
 
-AI agents, MCP servers and skills for security testing: pentesting, networks, OSINT, reverse engineering, malware, hardware and defense.
+AI agents, MCP servers and skills for security testing: pentesting, networks, OSINT, reverse engineering, web, apps, malware, hardware and defense.
 
 > [!WARNING]
 > Use these tools only on systems you own or have written permission to test.
@@ -14,12 +14,14 @@ Stars, licenses and dates are from December 30, 2026.
 
 - [AI pentest agents](#ai-pentest-agents)
 - [Pentest MCP servers](#pentest-mcp-servers)
+- [Web apps and APIs](#web-apps-and-apis)
+- [Mobile and desktop apps](#mobile-and-desktop-apps)
 - [Network and packet analysis](#network-and-packet-analysis)
 - [Active Directory](#active-directory)
 - [OSINT](#osint)
 - [Reverse engineering](#reverse-engineering)
 - [Malware analysis](#malware-analysis)
-- [Hardware, radio and mobile](#hardware-radio-and-mobile)
+- [Hardware and radio](#hardware-and-radio)
 - [Cloud and code](#cloud-and-code)
 - [Bug bounty, skills and CTF](#bug-bounty-skills-and-ctf)
 - [Testing AI and MCP](#testing-ai-and-mcp)
@@ -47,6 +49,7 @@ Stars, licenses and dates are from December 30, 2026.
 | [xalgorix/xalgorix](https://github.com/xalgorix/xalgorix) | Web app and API testing with verified findings | 1.8k | 2026-12 | Apache-2.0 |
 | [JoasASantos/NeuroSploit](https://github.com/JoasASantos/NeuroSploit) | AI pentesting framework | 1.7k | 2026-12 | MIT |
 | [ASCIT31/Dark-Moon](https://github.com/ASCIT31/Dark-Moon) | Agents for web, cloud, Active Directory and Kubernetes | 1.7k | 2026-12 | AGPL-3.0 |
+| [pikpikcu/airecon](https://github.com/pikpikcu/airecon) | Local LLM agent with a Kali Linux sandbox | 1.2k | 2026-11 | MIT |
 | [martian56/redcell](https://github.com/martian56/redcell) | Runs a pentest inside a Kali container and writes the report | 565 | 2026-12 | MIT |
 
 ## Pentest MCP servers
@@ -64,6 +67,53 @@ Stars, licenses and dates are from December 30, 2026.
 | [DMontgomery40/pentest-mcp](https://github.com/DMontgomery40/pentest-mcp) | nmap and other pentest tools | 151 | 2026-10 | AGPL-3.0 |
 | [rfunix/tengu](https://github.com/rfunix/tengu) | Pentesting MCP server | 70 | 2026-06 | MIT |
 | [PortSwigger/mcp-server](https://github.com/PortSwigger/mcp-server) | Burp Suite, from PortSwigger | 45 | 2026-12 | GPL-3.0 |
+
+## Web apps and APIs
+
+| Tool | What it does | Stars | Updated | License |
+|---|---|---|---|---|
+| [BugTraceAI/BugTraceAI](https://github.com/BugTraceAI/BugTraceAI) | Self-hosted web pentesting suite with API testing | 416 | 2026-10 | Apache-2.0 |
+| [ok-helloworld/vibe-pentest](https://github.com/ok-helloworld/vibe-pentest) | Multi-agent testing of web apps, APIs and admin panels | 405 | 2026-09 | AGPL-3.0 |
+| [Teycir/BurpAPISecuritySuite](https://github.com/Teycir/BurpAPISecuritySuite) | Burp Suite extension for API testing, including BOLA and IDOR | 384 | 2026-08 | MIT |
+| [c0tton-fluff/caido-mcp-server](https://github.com/c0tton-fluff/caido-mcp-server) | Caido proxy | 177 | 2026-12 | MIT |
+| [hahwul/gori](https://github.com/hahwul/gori) | Intercepting proxy for the terminal, for people and agents | 164 | 2026-12 | Apache-2.0 |
+| [snapspecter/mitmproxy-mcp](https://github.com/snapspecter/mitmproxy-mcp) | Inspect, filter and modify traffic with mitmproxy | 150 | 2026-11 | MIT |
+| [humaidhahm/opencode-pentester](https://github.com/humaidhahm/opencode-pentester) | Web pentesting and code audit through OpenCode | 130 | 2026-12 | Other |
+| [spectral-mcp/spectral](https://github.com/spectral-mcp/spectral) | Turns captured app traffic into tools an agent can call | 126 | 2026-03 | MIT |
+| [frendysanusi/agent-pentest-skills](https://github.com/frendysanusi/agent-pentest-skills) | Web pentesting skills for coding agents | 108 | 2026-11 | None |
+| [usestring/powhttp-mcp](https://github.com/usestring/powhttp-mcp) | HTTP request debugging with powhttp | 94 | 2026-09 | AGPL-3.0 |
+| [dtkmn/mcp-zap-server](https://github.com/dtkmn/mcp-zap-server) | Self-hosted ZAP web scanning | 72 | 2026-12 | Apache-2.0 |
+| [NusaSec/Hackbot-Arena](https://github.com/NusaSec/Hackbot-Arena) | 30 web security labs for benchmarking agents | 70 | 2026-09 | Apache-2.0 |
+| [sfr-development/WonderSuite-Ai-Bug-Bounty](https://github.com/sfr-development/WonderSuite-Ai-Bug-Bounty) | Desktop web testing platform with an intercepting proxy | 64 | 2026-12 | MIT |
+| [Gabson0x/offsec-browser](https://github.com/Gabson0x/offsec-browser) | Chrome MCP for offensive security | 48 | 2026-12 | MIT |
+| [six2dez/drift](https://github.com/six2dez/drift) | AI helper for manual web testing in Caido | 46 | 2026-09 | MIT |
+| [Dest1ny-Sec/Luvv-MCP](https://github.com/Dest1ny-Sec/Luvv-MCP) | Front-end security analysis | 43 | 2026-08 | MIT |
+| [badchars/hackbrowser-mcp](https://github.com/badchars/hackbrowser-mcp) | Firefox browser built for security testing | 35 | 2026-03 | MIT |
+| [xyun92/trilane](https://github.com/xyun92/trilane) | Gray-box testing of web apps and APIs | 34 | 2026-12 | Apache-2.0 |
+
+## Mobile and desktop apps
+
+| Tool | What it does | Stars | Updated | License |
+|---|---|---|---|---|
+| [firerpa/lamda](https://github.com/firerpa/lamda) | Android device control and traffic interception | 8.9k | 2026-12 | MIT |
+| [CreditTone/hooker](https://github.com/CreditTone/hooker) | Frida toolkit for Android with automatic hook generation | 5.4k | 2026-09 | None |
+| [zinja-coder/apktool-mcp-server](https://github.com/zinja-coder/apktool-mcp-server) | Apktool | 728 | 2026-07 | Apache-2.0 |
+| [z3n70/Frida-Script-Runner](https://github.com/z3n70/Frida-Script-Runner) | Frida for Android and iOS with AI-assisted scripts | 391 | 2026-12 | MIT |
+| [index-login/MobileRE-Skill](https://github.com/index-login/MobileRE-Skill) | Mobile reverse engineering skills | 318 | 2026-11 | MIT |
+| [muyang520/MuProbe-Agent](https://github.com/muyang520/MuProbe-Agent) | Mobile and web reverse engineering workbench | 304 | 2026-12 | MIT |
+| [f3rb123/beetle](https://github.com/f3rb123/beetle) | Offline analysis of Android, iOS, Flutter and React Native apps | 193 | 2026-07 | Apache-2.0 |
+| [ZSA233/frida-analykit](https://github.com/ZSA233/frida-analykit) | Frida toolkit for Android with MCP support | 159 | 2026-05 | MIT |
+| [hkl1x/minihunt](https://github.com/hkl1x/minihunt) | WeChat mini program testing | 158 | 2026-12 | None |
+| [2218164692/Frida-GUI-Helper](https://github.com/2218164692/Frida-GUI-Helper) | Frida workbench with a 32-tool MCP server | 154 | 2026-12 | MIT |
+| [Wtrwx/vesper](https://github.com/Wtrwx/vesper) | iOS reverse engineering | 97 | 2026-10 | MIT |
+| [freelyflyyy/dnSpy.MCP](https://github.com/freelyflyyy/dnSpy.MCP) | .NET apps in dnSpyEx | 93 | 2026-12 | GPL-3.0 |
+| [augenthere/Rea-Android](https://github.com/augenthere/Rea-Android) | Offline Android reverse engineering kit | 84 | 2026-12 | Apache-2.0 |
+| [24-2021/Badger](https://github.com/24-2021/Badger) | Android debugging with ADB, Frida and MCP | 56 | 2026-12 | MIT |
+| [FlyPhantomFly/android-re-mcp](https://github.com/FlyPhantomFly/android-re-mcp) | Android reverse engineering, 163 tools | 43 | 2026-12 | MIT |
+| [cervonwong/ILSpy-MCP](https://github.com/cervonwong/ILSpy-MCP) | .NET apps in ILSpy | 37 | 2026-08 | MIT |
+| [harshdhamaniya/mobile-security-skill](https://github.com/harshdhamaniya/mobile-security-skill) | Android and iOS audits based on OWASP MASVS and MASTG | 37 | 2026-10 | MIT |
+| [suffixing/apkscope](https://github.com/suffixing/apkscope) | APK decompiling, comparison and secret search | 36 | 2026-12 | Apache-2.0 |
+| [fullread/DeepADB](https://github.com/fullread/DeepADB) | Android Debug Bridge, 209 tools | 27 | 2026-12 | Apache-2.0 |
 
 ## Network and packet analysis
 
@@ -125,18 +175,15 @@ Stars, licenses and dates are from December 30, 2026.
 | [REMnux/remnux-mcp-server](https://github.com/REMnux/remnux-mcp-server) | REMnux toolkit, from REMnux | 145 | 2026-12 | GPL-3.0 |
 | [JoasASantos/Malvex](https://github.com/JoasASantos/Malvex) | 30+ integrated tools with an MCP server | 71 | 2026-10 | None |
 
-## Hardware, radio and mobile
+## Hardware and radio
 
 | Tool | What it does | Stars | Updated | License |
 |---|---|---|---|---|
-| [firerpa/lamda](https://github.com/firerpa/lamda) | Android device control and traffic interception | 8.9k | 2026-12 | MIT |
 | [emirmrkaljevic/usb-rea](https://github.com/emirmrkaljevic/usb-rea) | Works out USB device protocols | 1.8k | 2026-12 | MIT |
 | [attify/firmware-analysis-toolkit](https://github.com/attify/firmware-analysis-toolkit) | IoT firmware analysis and emulation | 1.6k | 2026-12 | Other |
 | [mattyspangler/AgentFlipper](https://github.com/mattyspangler/AgentFlipper) | Flipper Zero | 59 | 2026-12 | GPL-3.0 |
-| [24-2021/Badger](https://github.com/24-2021/Badger) | Android debugging with ADB, Frida and MCP | 56 | 2026-12 | MIT |
 | [roostercoopllc/flipper-mcp](https://github.com/roostercoopllc/flipper-mcp) | Flipper Zero: Sub-GHz, NFC, RFID, IR and BLE | 39 | 2026-03 | MIT |
 | [N-Erickson/AetherLink-SDR-MCP](https://github.com/N-Erickson/AetherLink-SDR-MCP) | RTL-SDR and HackRF | 34 | 2026-11 | MIT |
-| [fullread/DeepADB](https://github.com/fullread/DeepADB) | Android Debug Bridge, 209 tools | 27 | 2026-12 | Apache-2.0 |
 
 ## Cloud and code
 
@@ -157,8 +204,12 @@ Stars, licenses and dates are from December 30, 2026.
 | [yaklang/hack-skills](https://github.com/yaklang/hack-skills) | Hacking skills for AI agents | 2.9k | 2026-12 | MIT |
 | [0xSteph/pentest-ai-agents](https://github.com/0xSteph/pentest-ai-agents) | Claude Code subagents for pentesting | 2.6k | 2026-12 | MIT |
 | [uphiago/recon-skills](https://github.com/uphiago/recon-skills) | Recon and web vulnerability skills | 1.5k | 2026-11 | MIT |
+| [H-mmer/pentest-agents](https://github.com/H-mmer/pentest-agents) | Bug bounty framework with 48 agents | 1.5k | 2026-06 | None |
 | [verialabs/ctf-agent](https://github.com/verialabs/ctf-agent) | CTF solver that races several models | 1.0k | 2026-03 | MIT |
 | [R-s0n/ars0n-framework-v2](https://github.com/R-s0n/ars0n-framework-v2) | Bug bounty framework for beginners | 962 | 2026-12 | GPL-3.0 |
+| [transilienceai/communitytools](https://github.com/transilienceai/communitytools) | Claude Code skills and agents for pentesting | 663 | 2026-07 | MIT |
+| [lissy93/bug-bounties](https://github.com/lissy93/bug-bounties) | Directory of bug bounty programs with an MCP server and API | 519 | 2026-12 | MIT |
+| [Limbo0x01/osm](https://github.com/Limbo0x01/osm) | Bug bounty agent for the terminal | 172 | 2026-12 | MIT |
 
 ## Testing AI and MCP
 
