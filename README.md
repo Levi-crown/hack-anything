@@ -16,6 +16,7 @@ Stars, licenses and dates are from December 30, 2026.
 - [Pentest MCP servers](#pentest-mcp-servers)
 - [Web apps and APIs](#web-apps-and-apis)
 - [SQL and NoSQL injection](#sql-and-nosql-injection)
+- [Password auditing and hashes](#password-auditing-and-hashes)
 - [Load testing and DDoS defense](#load-testing-and-ddos-defense)
 - [Mobile and desktop apps](#mobile-and-desktop-apps)
 - [Network and packet analysis](#network-and-packet-analysis)
@@ -109,6 +110,33 @@ Test only apps you own or have written permission to test. Use the practice lab 
 | [digininja/nosqlilab](https://github.com/digininja/nosqlilab) | Practice lab for NoSQL injection | 140 | 2026-02 | None |
 | [drcrypterdotru/sqlmap-skynet](https://github.com/drcrypterdotru/sqlmap-skynet) | sqlmap with an AI agent and MCP tools | 117 | 2026-02 | Apache-2.0 |
 | [f1tz/mcp-for-security-python](https://github.com/f1tz/mcp-for-security-python) | MCP servers for sqlmap, FFUF, Nmap and others | 43 | 2025-06 | MIT |
+
+## Password auditing and hashes
+
+For your own passwords, CTFs and audits approved in writing. A hash cannot be reversed. These tools guess passwords and compare the results.
+
+| Tool | What it does | Stars | Updated | License |
+|---|---|---|---|---|
+| [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists) | Wordlists for security testing | 75.6k | 2026-12 | MIT |
+| [hashcat/hashcat](https://github.com/hashcat/hashcat) | Password recovery on the GPU | 27.7k | 2026-12 | None |
+| [bee-san/Ciphey](https://github.com/bee-san/Ciphey) | Detects and decodes encodings, ciphers and some hashes | 21.9k | 2026-12 | MIT |
+| [dropbox/zxcvbn](https://github.com/dropbox/zxcvbn) | Password strength estimation for your own apps | 16.1k | 2024-08 | MIT |
+| [openwall/john](https://github.com/openwall/john) | John the Ripper, offline password auditing | 14.1k | 2026-12 | Other |
+| [Mebus/cupp](https://github.com/Mebus/cupp) | Builds wordlists from common password habits | 6.7k | 2026-07 | GPL-3.0 |
+| [digininja/CeWL](https://github.com/digininja/CeWL) | Builds wordlists from a website | 2.9k | 2026-12 | None |
+| [brannondorsey/PassGAN](https://github.com/brannondorsey/PassGAN) | Password guessing with a neural network (2017 research) | 2.0k | 2023-02 | MIT |
+| [hashtopolis/server](https://github.com/hashtopolis/server) | Runs Hashcat across several machines | 1.9k | 2026-12 | GPL-3.0 |
+| [bee-san/Name-That-Hash](https://github.com/bee-san/Name-That-Hash) | Identifies the type of a hash | 1.7k | 2026-12 | GPL-3.0 |
+| [Jayy001/Search-That-Hash](https://github.com/Jayy001/Search-That-Hash) | Looks a hash up in online databases | 1.4k | 2025-03 | GPL-3.0 |
+| [noraj/haiti](https://github.com/noraj/haiti) | Identifies the type of a hash | 1.0k | 2026-12 | MIT |
+| [cupslab/neural_network_cracking](https://github.com/cupslab/neural_network_cracking) | Password strength research with neural networks | 245 | 2019-12 | Other |
+| [Tzohar/PassLLM](https://github.com/Tzohar/PassLLM) | Password guessing with an LLM (USENIX 2025 research) | 173 | 2026-12 | GPL-3.0 |
+| [PaperMtn/lil-pwny](https://github.com/PaperMtn/lil-pwny) | Offline audit of Active Directory passwords | 167 | 2024-08 | GPL-3.0 |
+| [d4ichi/PassGAN](https://github.com/d4ichi/PassGAN) | PassGAN for Python 3.12 and TensorFlow 2 | 151 | 2026-11 | MIT |
+| [javirandor/passgpt](https://github.com/javirandor/passgpt) | Password modeling with an LLM | 106 | 2025-03 | Other |
+| [MorDavid/Hashcat-MCP](https://github.com/MorDavid/Hashcat-MCP) | Hashcat MCP server | 27 | 2025-06 | None |
+| [techchipnet/hashcat-mcp](https://github.com/techchipnet/hashcat-mcp) | Hashcat MCP server | 23 | 2026-04 | Apache-2.0 |
+| [Chocapikk/cewlai](https://github.com/Chocapikk/cewlai) | AI wordlist generator | 16 | 2026-12 | MIT |
 
 ## Load testing and DDoS defense
 
