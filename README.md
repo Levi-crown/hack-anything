@@ -1,0 +1,199 @@
+# Awesome AI Hacking Tools
+
+AI agents, MCP servers and skills for security testing: pentesting, networks, OSINT, reverse engineering, malware, hardware and defense.
+
+> [!WARNING]
+> Use these tools only on systems you own or have written permission to test.
+> Many of them run commands on your computer. Read the code first and run them in a virtual machine.
+
+Tools are listed from public information: name, description, stars, license and last update. Their code was not reviewed, and a listing is not an endorsement.
+
+Stars, licenses and dates are from December 30, 2026.
+
+## Contents
+
+- [AI pentest agents](#ai-pentest-agents)
+- [Pentest MCP servers](#pentest-mcp-servers)
+- [Network and packet analysis](#network-and-packet-analysis)
+- [Active Directory](#active-directory)
+- [OSINT](#osint)
+- [Reverse engineering](#reverse-engineering)
+- [Malware analysis](#malware-analysis)
+- [Hardware, radio and mobile](#hardware-radio-and-mobile)
+- [Cloud and code](#cloud-and-code)
+- [Bug bounty, skills and CTF](#bug-bounty-skills-and-ctf)
+- [Testing AI and MCP](#testing-ai-and-mcp)
+- [Defense](#defense)
+- [More lists](#more-lists)
+- [Contributing](#contributing)
+
+## AI pentest agents
+
+| Tool | What it does | Stars | Updated | License |
+|---|---|---|---|---|
+| [usestrix/strix](https://github.com/usestrix/strix) | Finds and fixes vulnerabilities in your apps | 83.4k | 2026-12 | Apache-2.0 |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Self-hosted autonomous pentesting | 59.2k | 2026-12 | AGPL-3.0 |
+| [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | Web and API pentester that reads the source code | 55.6k | 2026-12 | AGPL-3.0 |
+| [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | Autonomous multi-agent pentesting | 37.3k | 2026-12 | MIT |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous red team agent | 31.4k | 2026-12 | Apache-2.0 |
+| [GreyDGL/PentestGPT](https://github.com/GreyDGL/PentestGPT) | Pentesting framework built on LLMs | 17.2k | 2026-12 | MIT |
+| [oritera/Cairn](https://github.com/oritera/Cairn) | State-space search engine, tested on autonomous pentesting | 7.9k | 2026-09 | AGPL-3.0 |
+| [lintsinghua/DeepAudit](https://github.com/lintsinghua/DeepAudit) | Multi-agent code audit with sandboxed proof of concept | 7.5k | 2026-12 | AGPL-3.0 |
+| [CyberStrikeus/CyberStrike](https://github.com/CyberStrikeus/CyberStrike) | Harness for automated pentesting | 4.7k | 2026-12 | AGPL-3.0 |
+| [samugit83/redamon](https://github.com/samugit83/redamon) | Maps the attack surface into a graph | 4.0k | 2026-12 | MIT |
+| [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) | Swarm of agents that test an app together | 3.9k | 2026-12 | AGPL-3.0 |
+| [GH05TCREW/pentestagent](https://github.com/GH05TCREW/pentestagent) | Black-box testing, bug bounty and red teaming | 3.4k | 2026-12 | MIT |
+| [0xSteph/pentest-ai](https://github.com/0xSteph/pentest-ai) | Re-runs each exploit to prove the finding | 1.9k | 2026-12 | MIT |
+| [xalgorix/xalgorix](https://github.com/xalgorix/xalgorix) | Web app and API testing with verified findings | 1.8k | 2026-12 | Apache-2.0 |
+| [JoasASantos/NeuroSploit](https://github.com/JoasASantos/NeuroSploit) | AI pentesting framework | 1.7k | 2026-12 | MIT |
+| [ASCIT31/Dark-Moon](https://github.com/ASCIT31/Dark-Moon) | Agents for web, cloud, Active Directory and Kubernetes | 1.7k | 2026-12 | AGPL-3.0 |
+| [martian56/redcell](https://github.com/martian56/redcell) | Runs a pentest inside a Kali container and writes the report | 565 | 2026-12 | MIT |
+
+## Pentest MCP servers
+
+| Tool | What it does | Stars | Updated | License |
+|---|---|---|---|---|
+| [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | 150+ security tools for AI agents | 17.4k | 2026-08 | MIT |
+| [mukul975/cve-mcp-server](https://github.com/mukul975/cve-mcp-server) | CVE, EPSS and CISA KEV lookups | 2.2k | 2026-10 | Apache-2.0 |
+| [six2dez/burp-ai-agent](https://github.com/six2dez/burp-ai-agent) | Burp Suite extension with built-in MCP | 1.6k | 2026-10 | MIT |
+| [danielgallen/mcp-server](https://github.com/danielgallen/mcp-server) | Burp Suite | 1.3k | 2026-12 | GPL-3.0 |
+| [Wh0am123/MCP-Kali-Server](https://github.com/Wh0am123/MCP-Kali-Server) | Connects an agent to a Kali machine | 919 | 2026-03 | MIT |
+| [GH05TCREW/MetasploitMCP](https://github.com/GH05TCREW/MetasploitMCP) | Metasploit | 797 | 2026-02 | Apache-2.0 |
+| [PatrikFehrenbach/h1-brain](https://github.com/PatrikFehrenbach/h1-brain) | HackerOne | 372 | 2026-11 | MIT |
+| [Cy-S3c/BurpMCP-Ultra](https://github.com/Cy-S3c/BurpMCP-Ultra) | Burp Suite Professional, 149 tools | 345 | 2026-12 | MIT |
+| [DMontgomery40/pentest-mcp](https://github.com/DMontgomery40/pentest-mcp) | nmap and other pentest tools | 151 | 2026-10 | AGPL-3.0 |
+| [rfunix/tengu](https://github.com/rfunix/tengu) | Pentesting MCP server | 70 | 2026-06 | MIT |
+| [PortSwigger/mcp-server](https://github.com/PortSwigger/mcp-server) | Burp Suite, from PortSwigger | 45 | 2026-12 | GPL-3.0 |
+
+## Network and packet analysis
+
+| Tool | What it does | Stars | Updated | License |
+|---|---|---|---|---|
+| [kubeshark/kubeshark](https://github.com/kubeshark/kubeshark) | Kubernetes network traffic | 12.2k | 2026-12 | Apache-2.0 |
+| [hevnsnt/CVEngine](https://github.com/hevnsnt/CVEngine) | External attack surface assessment | 952 | 2026-12 | GPL-3.0 |
+| [0xKoda/WireMCP](https://github.com/0xKoda/WireMCP) | Wireshark | 612 | 2025-07 | MIT |
+| [bx33661/Wireshark-MCP](https://github.com/bx33661/Wireshark-MCP) | Ask questions about a .pcap file | 458 | 2026-12 | MIT |
+| [weirdmachine64/SharkMCP](https://github.com/weirdmachine64/SharkMCP) | PCAP analysis | 78 | 2026-04 | MIT |
+| [khuynh22/mcp-wireshark](https://github.com/khuynh22/mcp-wireshark) | Live capture and .pcap parsing | 74 | 2026-12 | MIT |
+| [mcpcap/mcpcap](https://github.com/mcpcap/mcpcap) | PCAP analysis | 55 | 2026-10 | MIT |
+| [NormB/sipnab](https://github.com/NormB/sipnab) | SIP and RTP capture | 43 | 2026-12 | Apache-2.0 |
+| [nsasoft/nsauditor-ai](https://github.com/nsasoft/nsauditor-ai) | Network scanner with 27 discovery plugins | 25 | 2026-12 | MIT |
+
+## Active Directory
+
+| Tool | What it does | Stars | Updated | License |
+|---|---|---|---|---|
+| [capture0x/AdStrike](https://github.com/capture0x/AdStrike) | Enumeration and attack-path analysis | 528 | 2026-10 | MIT |
+| [MorDavid/BloodHound-MCP-AI](https://github.com/MorDavid/BloodHound-MCP-AI) | BloodHound | 387 | 2025-06 | None |
+| [mwnickerson/bloodhound_mcp](https://github.com/mwnickerson/bloodhound_mcp) | BloodHound | 155 | 2026-12 | GPL-3.0 |
+
+## OSINT
+
+| Tool | What it does | Stars | Updated | License |
+|---|---|---|---|---|
+| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | Global intelligence dashboard and MCP server | 96.5k | 2026-12 | AGPL-3.0 |
+| [BigBodyCobain/Shadowbroker](https://github.com/BigBodyCobain/Shadowbroker) | Aircraft, satellites and other public feeds | 12.0k | 2026-12 | AGPL-3.0 |
+| [kaifcodec/user-scanner](https://github.com/kaifcodec/user-scanner) | Email and username lookup with MCP support | 6.2k | 2026-12 | MIT |
+| [alpkeskin/mosint](https://github.com/alpkeskin/mosint) | Email OSINT with cited findings | 6.1k | 2026-12 | MIT |
+| [OpenOSINT/OpenOSINT](https://github.com/OpenOSINT/OpenOSINT) | 21 public-source tools, MCP server and Claude Code plugin | 2.2k | 2026-12 | MIT |
+| [marc-shade/world-intel-mcp](https://github.com/marc-shade/world-intel-mcp) | 160 tools over free public APIs | 1.1k | 2026-10 | MIT |
+| [badchars/darknet-mcp-server](https://github.com/badchars/darknet-mcp-server) | Breach, ransomware and dark web intelligence | 570 | 2026-09 | MIT |
+| [w0h1v/mcp-maigret](https://github.com/w0h1v/mcp-maigret) | Username search with Maigret | 286 | 2026-12 | MIT |
+| [w0h1v/mcp-shodan](https://github.com/w0h1v/mcp-shodan) | Shodan | 200 | 2026-12 | MIT |
+| [w0h1v/mcp-virustotal](https://github.com/w0h1v/mcp-virustotal) | VirusTotal | 158 | 2026-12 | MIT |
+| [w0h1v/mcp-dnstwist](https://github.com/w0h1v/mcp-dnstwist) | Finds lookalike domains | 52 | 2026-12 | MIT |
+
+## Reverse engineering
+
+| Tool | What it does | Stars | Updated | License |
+|---|---|---|---|---|
+| [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) | IDA Pro | 13.9k | 2026-12 | MIT |
+| [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) | Ghidra | 12.4k | 2026-10 | Apache-2.0 |
+| [bethington/ghidra-mcp](https://github.com/bethington/ghidra-mcp) | Ghidra, 200+ tools, GUI and headless | 6.6k | 2026-12 | Apache-2.0 |
+| [zhizhuodemao/js-reverse-mcp](https://github.com/zhizhuodemao/js-reverse-mcp) | JavaScript debugging in Chrome | 3.2k | 2026-12 | Apache-2.0 |
+| [zinja-coder/jadx-ai-mcp](https://github.com/zinja-coder/jadx-ai-mcp) | Android apps in JADX | 3.1k | 2026-12 | Apache-2.0 |
+| [vmoranv/jshookmcp](https://github.com/vmoranv/jshookmcp) | 735 tools across 36 domains | 2.2k | 2026-12 | AGPL-3.0 |
+| [fosdickio/binary_ninja_mcp](https://github.com/fosdickio/binary_ninja_mcp) | Binary Ninja | 500 | 2026-12 | GPL-3.0 |
+| [radareorg/radare2-mcp](https://github.com/radareorg/radare2-mcp) | radare2 | 405 | 2026-12 | MIT |
+
+## Malware analysis
+
+| Tool | What it does | Stars | Updated | License |
+|---|---|---|---|---|
+| [JameZUK/Arkana](https://github.com/JameZUK/Arkana) | 250+ MCP tools for binary analysis | 279 | 2026-12 | MIT |
+| [sjkim1127/Reversecore_MCP](https://github.com/sjkim1127/Reversecore_MCP) | Automated reverse engineering and malware analysis | 234 | 2026-12 | MIT |
+| [REMnux/remnux-mcp-server](https://github.com/REMnux/remnux-mcp-server) | REMnux toolkit, from REMnux | 145 | 2026-12 | GPL-3.0 |
+| [JoasASantos/Malvex](https://github.com/JoasASantos/Malvex) | 30+ integrated tools with an MCP server | 71 | 2026-10 | None |
+
+## Hardware, radio and mobile
+
+| Tool | What it does | Stars | Updated | License |
+|---|---|---|---|---|
+| [firerpa/lamda](https://github.com/firerpa/lamda) | Android device control and traffic interception | 8.9k | 2026-12 | MIT |
+| [emirmrkaljevic/usb-rea](https://github.com/emirmrkaljevic/usb-rea) | Works out USB device protocols | 1.8k | 2026-12 | MIT |
+| [attify/firmware-analysis-toolkit](https://github.com/attify/firmware-analysis-toolkit) | IoT firmware analysis and emulation | 1.6k | 2026-12 | Other |
+| [mattyspangler/AgentFlipper](https://github.com/mattyspangler/AgentFlipper) | Flipper Zero | 59 | 2026-12 | GPL-3.0 |
+| [24-2021/Badger](https://github.com/24-2021/Badger) | Android debugging with ADB, Frida and MCP | 56 | 2026-12 | MIT |
+| [roostercoopllc/flipper-mcp](https://github.com/roostercoopllc/flipper-mcp) | Flipper Zero: Sub-GHz, NFC, RFID, IR and BLE | 39 | 2026-03 | MIT |
+| [N-Erickson/AetherLink-SDR-MCP](https://github.com/N-Erickson/AetherLink-SDR-MCP) | RTL-SDR and HackRF | 34 | 2026-11 | MIT |
+| [fullread/DeepADB](https://github.com/fullread/DeepADB) | Android Debug Bridge, 209 tools | 27 | 2026-12 | Apache-2.0 |
+
+## Cloud and code
+
+| Tool | What it does | Stars | Updated | License |
+|---|---|---|---|---|
+| [semgrep/semgrep](https://github.com/semgrep/semgrep) | Static code analysis | 18.6k | 2026-12 | LGPL-2.1 |
+| [prowler-cloud/prowler](https://github.com/prowler-cloud/prowler) | Cloud security assessment | 15.5k | 2026-12 | Apache-2.0 |
+| [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | Kubernetes diagnosis | 8.4k | 2026-12 | Apache-2.0 |
+| [protectai/vulnhuntr](https://github.com/protectai/vulnhuntr) | Finds vulnerabilities in Python code with LLMs | 2.9k | 2025-02 | AGPL-3.0 |
+| [badchars/cloud-audit-mcp](https://github.com/badchars/cloud-audit-mcp) | AWS, Azure and GCP misconfigurations | 28 | 2026-03 | MIT |
+
+## Bug bounty, skills and CTF
+
+| Tool | What it does | Stars | Updated | License |
+|---|---|---|---|---|
+| [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | 817 cybersecurity skills for AI agents | 38.4k | 2026-12 | Apache-2.0 |
+| [awarexone/Agentic-Bug-Hunter](https://github.com/awarexone/Agentic-Bug-Hunter) | Bug bounty toolkit | 6.4k | 2026-11 | MIT |
+| [yaklang/hack-skills](https://github.com/yaklang/hack-skills) | Hacking skills for AI agents | 2.9k | 2026-12 | MIT |
+| [0xSteph/pentest-ai-agents](https://github.com/0xSteph/pentest-ai-agents) | Claude Code subagents for pentesting | 2.6k | 2026-12 | MIT |
+| [uphiago/recon-skills](https://github.com/uphiago/recon-skills) | Recon and web vulnerability skills | 1.5k | 2026-11 | MIT |
+| [verialabs/ctf-agent](https://github.com/verialabs/ctf-agent) | CTF solver that races several models | 1.0k | 2026-03 | MIT |
+| [R-s0n/ars0n-framework-v2](https://github.com/R-s0n/ars0n-framework-v2) | Bug bounty framework for beginners | 962 | 2026-12 | GPL-3.0 |
+
+## Testing AI and MCP
+
+| Tool | What it does | Stars | Updated | License |
+|---|---|---|---|---|
+| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Scans AI agent skills | 31.2k | 2026-12 | Apache-2.0 |
+| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | LLM testing and red teaming | 29.0k | 2026-12 | MIT |
+| [NVIDIA/garak](https://github.com/NVIDIA/garak) | LLM vulnerability scanner | 13.8k | 2026-12 | Apache-2.0 |
+| [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | Scans agents, skills, MCP servers and AI infrastructure | 8.1k | 2026-12 | Apache-2.0 |
+| [snyk/agent-scan](https://github.com/snyk/agent-scan) | Scans agents, MCP servers and skills | 3.4k | 2026-12 | Apache-2.0 |
+| [confident-ai/deepteam](https://github.com/confident-ai/deepteam) | Red teaming for LLMs and agents | 3.2k | 2026-12 | Apache-2.0 |
+| [cisco-ai-defense/mcp-scanner](https://github.com/cisco-ai-defense/mcp-scanner) | Scans MCP servers | 1.2k | 2026-12 | Apache-2.0 |
+
+## Defense
+
+| Tool | What it does | Stars | Updated | License |
+|---|---|---|---|---|
+| [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | AI security operations center | 9.9k | 2026-12 | AGPL-3.0 |
+| [ThreatDefence/agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections) | Detection rules for AI attack frameworks | 2.6k | 2026-12 | MIT |
+| [Vigil-SOC/vigil](https://github.com/Vigil-SOC/vigil) | AI security operations with human approval | 909 | 2026-12 | Apache-2.0 |
+| [alokemajumder/Wazuh-MCP-Server](https://github.com/alokemajumder/Wazuh-MCP-Server) | Wazuh, 56 tools | 310 | 2026-12 | MIT |
+
+## More lists
+
+| Tool | What it does | Stars | Updated | License |
+|---|---|---|---|---|
+| [scadastrangelove/awesome-ai-security-tools](https://github.com/scadastrangelove/awesome-ai-security-tools) | AI security tools | 1.8k | 2026-12 | Other |
+| [EvanThomasLuke/Awesome-AI-Hacking-Agents](https://github.com/EvanThomasLuke/Awesome-AI-Hacking-Agents) | AI hacking agents | 824 | 2026-12 | None |
+| [Puliczek/awesome-mcp-security](https://github.com/Puliczek/awesome-mcp-security) | MCP security | 759 | 2026-12 | CC0-1.0 |
+| [soxoj/awesome-osint-mcp-servers](https://github.com/soxoj/awesome-osint-mcp-servers) | OSINT MCP servers | 595 | 2026-12 | MIT |
+
+## Contributing
+
+Open a pull request that adds one tool to the section it fits. Include the link, a short description of what it does, and its license. Tools must be public, use AI or work with an AI agent, and not be archived.
+
+## License
+
+This list is released under [CC0 1.0](LICENSE). Each tool keeps its own license.
