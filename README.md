@@ -15,10 +15,13 @@ Stars, licenses and dates are from December 30, 2026.
 - [AI pentest agents](#ai-pentest-agents)
 - [Pentest MCP servers](#pentest-mcp-servers)
 - [Web apps and APIs](#web-apps-and-apis)
+- [SQL and NoSQL injection](#sql-and-nosql-injection)
+- [Load testing and DDoS defense](#load-testing-and-ddos-defense)
 - [Mobile and desktop apps](#mobile-and-desktop-apps)
 - [Network and packet analysis](#network-and-packet-analysis)
 - [Active Directory](#active-directory)
 - [OSINT](#osint)
+- [Image search and forensics](#image-search-and-forensics)
 - [Social engineering](#social-engineering)
 - [Reverse engineering](#reverse-engineering)
 - [Malware analysis](#malware-analysis)
@@ -92,6 +95,40 @@ Stars, licenses and dates are from December 30, 2026.
 | [badchars/hackbrowser-mcp](https://github.com/badchars/hackbrowser-mcp) | Firefox browser built for security testing | 35 | 2026-03 | MIT |
 | [xyun92/trilane](https://github.com/xyun92/trilane) | Gray-box testing of web apps and APIs | 34 | 2026-12 | Apache-2.0 |
 
+## SQL and NoSQL injection
+
+Test only apps you own or have written permission to test. Use the practice lab to learn.
+
+| Tool | What it does | Stars | Updated | License |
+|---|---|---|---|---|
+| [sqlmapproject/sqlmap](https://github.com/sqlmapproject/sqlmap) | Automatic SQL injection testing | 39.4k | 2026-12 | Other |
+| [r0oth3x49/ghauri](https://github.com/r0oth3x49/ghauri) | SQL injection detection and testing | 4.1k | 2025-10 | MIT |
+| [codingo/NoSQLMap](https://github.com/codingo/NoSQLMap) | NoSQL injection testing for databases and web apps | 3.4k | 2026-12 | GPL-3.0 |
+| [atiilla/sqlmap-ai](https://github.com/atiilla/sqlmap-ai) | sqlmap guided by AI | 458 | 2026-02 | MIT |
+| [Charlie-belmer/nosqli](https://github.com/Charlie-belmer/nosqli) | NoSQL injection scanner for MongoDB apps | 415 | 2021-10 | AGPL-3.0 |
+| [digininja/nosqlilab](https://github.com/digininja/nosqlilab) | Practice lab for NoSQL injection | 140 | 2026-02 | None |
+| [drcrypterdotru/sqlmap-skynet](https://github.com/drcrypterdotru/sqlmap-skynet) | sqlmap with an AI agent and MCP tools | 117 | 2026-02 | Apache-2.0 |
+| [f1tz/mcp-for-security-python](https://github.com/f1tz/mcp-for-security-python) | MCP servers for sqlmap, FFUF, Nmap and others | 43 | 2025-06 | MIT |
+
+## Load testing and DDoS defense
+
+For measuring and protecting your own servers. Attack tools (DDoS, booters, stressers) are not accepted here.
+
+| Tool | What it does | Stars | Updated | License |
+|---|---|---|---|---|
+| [grafana/k6](https://github.com/grafana/k6) | Load testing with JavaScript | 32.7k | 2026-12 | AGPL-3.0 |
+| [locustio/locust](https://github.com/locustio/locust) | Load testing with Python | 28.4k | 2026-12 | MIT |
+| [crowdsecurity/crowdsec](https://github.com/crowdsecurity/crowdsec) | Blocks malicious traffic with shared threat data | 16.4k | 2026-12 | MIT |
+| [apache/jmeter](https://github.com/apache/jmeter) | Load testing | 9.6k | 2026-12 | Apache-2.0 |
+| [pavel-odintsov/fastnetmon](https://github.com/pavel-odintsov/fastnetmon) | DDoS detection | 3.7k | 2026-12 | GPL-2.0 |
+| [aws-solutions/distributed-load-testing-on-aws](https://github.com/aws-solutions/distributed-load-testing-on-aws) | Large load tests on AWS | 426 | 2026-12 | Other |
+| [juliodelimas/jmeter-mcp-server](https://github.com/juliodelimas/jmeter-mcp-server) | JMeter MCP server | 97 | 2026-09 | MIT |
+| [tempesta-tech/xFW](https://github.com/tempesta-tech/xFW) | DDoS protection for Linux with XDP | 93 | 2026-12 | GPL-2.0 |
+| [QAInsights/jmeter-mcp-server](https://github.com/QAInsights/jmeter-mcp-server) | JMeter MCP server | 74 | 2026-12 | None |
+| [QAInsights/jmeter-ai](https://github.com/QAInsights/jmeter-ai) | AI agent for JMeter test plans | 66 | 2026-12 | MIT |
+| [grafana/mcp-k6](https://github.com/grafana/mcp-k6) | k6 MCP server, from Grafana | 65 | 2026-12 | AGPL-3.0 |
+| [QAInsights/locust-mcp-server](https://github.com/QAInsights/locust-mcp-server) | Locust MCP server | 13 | 2025-04 | MIT |
+
 ## Mobile and desktop apps
 
 | Tool | What it does | Stars | Updated | License |
@@ -160,6 +197,22 @@ Includes a few well-known classics without AI. Do not use them to stalk or haras
 | [w0h1v/mcp-shodan](https://github.com/w0h1v/mcp-shodan) | Shodan | 200 | 2026-12 | MIT |
 | [w0h1v/mcp-virustotal](https://github.com/w0h1v/mcp-virustotal) | VirusTotal | 158 | 2026-12 | MIT |
 | [w0h1v/mcp-dnstwist](https://github.com/w0h1v/mcp-dnstwist) | Finds lookalike domains | 52 | 2026-12 | MIT |
+
+## Image search and forensics
+
+Do not use these to find or track private people.
+
+| Tool | What it does | Stars | Updated | License |
+|---|---|---|---|---|
+| [exiftool/exiftool](https://github.com/exiftool/exiftool) | Reads and writes image metadata | 5.5k | 2026-12 | GPL-3.0 |
+| [dessant/search-by-image](https://github.com/dessant/search-by-image) | Reverse image search browser extension | 3.9k | 2026-06 | GPL-3.0 |
+| [GuidoBartoli/sherloq](https://github.com/GuidoBartoli/sherloq) | Image forensics and tampering analysis | 3.3k | 2026-07 | GPL-3.0 |
+| [Decimation/SmartImage](https://github.com/Decimation/SmartImage) | Reverse image search across several engines | 1.4k | 2026-12 | None |
+| [atiilla/GeoIntel](https://github.com/atiilla/GeoIntel) | Estimates where a photo was taken with Gemini | 1.2k | 2026-03 | MIT |
+| [kitUIN/PicImageSearch](https://github.com/kitUIN/PicImageSearch) | Python library for reverse image search engines | 749 | 2026-12 | MIT |
+| [The-Osint-Toolbox/Image-Research-OSINT](https://github.com/The-Osint-Toolbox/Image-Research-OSINT) | Guide to image research | 590 | 2026-12 | None |
+| [n5za/osint-mcp](https://github.com/n5za/osint-mcp) | 86-tool OSINT MCP server with reverse image search | 105 | 2026-12 | MIT |
+| [stass/exif-mcp](https://github.com/stass/exif-mcp) | MCP server for image metadata | 42 | 2025-11 | BSD-2-Clause |
 
 ## Social engineering
 
