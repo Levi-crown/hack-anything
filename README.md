@@ -1,6 +1,6 @@
 # Awesome AI Hacking Tools
 
-AI agents, MCP servers and skills for security testing: pentesting, networks, OSINT, reverse engineering, web, apps, malware, hardware and defense.
+AI agents, MCP servers and skills for security testing: pentesting, networks, OSINT, social engineering, web, apps, malware, hardware and defense.
 
 > [!WARNING]
 > Use these tools only on systems you own or have written permission to test.
@@ -19,6 +19,7 @@ Stars, licenses and dates are from December 30, 2026.
 - [Network and packet analysis](#network-and-packet-analysis)
 - [Active Directory](#active-directory)
 - [OSINT](#osint)
+- [Social engineering](#social-engineering)
 - [Reverse engineering](#reverse-engineering)
 - [Malware analysis](#malware-analysis)
 - [Hardware and radio](#hardware-and-radio)
@@ -139,9 +140,16 @@ Stars, licenses and dates are from December 30, 2026.
 
 ## OSINT
 
+Includes a few well-known classics without AI. Do not use them to stalk or harass anyone.
+
 | Tool | What it does | Stars | Updated | License |
 |---|---|---|---|---|
+| [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | Username search across social networks | 124.8k | 2026-12 | MIT |
 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | Global intelligence dashboard and MCP server | 96.5k | 2026-12 | AGPL-3.0 |
+| [soxoj/maigret](https://github.com/soxoj/maigret) | Username search across thousands of sites | 42.5k | 2026-12 | MIT |
+| [mxrch/GHunt](https://github.com/mxrch/GHunt) | Google account research | 20.2k | 2026-04 | Other |
+| [laramies/theHarvester](https://github.com/laramies/theHarvester) | Emails, subdomains and names for a domain | 18.8k | 2026-12 | GPL-2.0 |
+| [megadose/holehe](https://github.com/megadose/holehe) | Checks which sites an email is registered on | 16.3k | 2024-09 | GPL-3.0 |
 | [BigBodyCobain/Shadowbroker](https://github.com/BigBodyCobain/Shadowbroker) | Aircraft, satellites and other public feeds | 12.0k | 2026-12 | AGPL-3.0 |
 | [kaifcodec/user-scanner](https://github.com/kaifcodec/user-scanner) | Email and username lookup with MCP support | 6.2k | 2026-12 | MIT |
 | [alpkeskin/mosint](https://github.com/alpkeskin/mosint) | Email OSINT with cited findings | 6.1k | 2026-12 | MIT |
@@ -152,6 +160,28 @@ Stars, licenses and dates are from December 30, 2026.
 | [w0h1v/mcp-shodan](https://github.com/w0h1v/mcp-shodan) | Shodan | 200 | 2026-12 | MIT |
 | [w0h1v/mcp-virustotal](https://github.com/w0h1v/mcp-virustotal) | VirusTotal | 158 | 2026-12 | MIT |
 | [w0h1v/mcp-dnstwist](https://github.com/w0h1v/mcp-dnstwist) | Finds lookalike domains | 52 | 2026-12 | MIT |
+
+## Social engineering
+
+For phishing simulations and awareness training that the organization has approved in writing. Phishing real people without permission is a crime. Most of these are well-known classics without AI.
+
+| Tool | What it does | Stars | Updated | License |
+|---|---|---|---|---|
+| [htr-tech/zphisher](https://github.com/htr-tech/zphisher) | Phishing page templates for awareness demos | 17.7k | 2024-08 | GPL-3.0 |
+| [kgretzky/evilginx2](https://github.com/kgretzky/evilginx2) | Reverse proxy that shows how phishing gets past MFA | 16.1k | 2026-06 | BSD-3-Clause |
+| [trustedsec/social-engineer-toolkit](https://github.com/trustedsec/social-engineer-toolkit) | The Social-Engineer Toolkit (SET) | 15.6k | 2026-06 | None |
+| [wifiphisher/wifiphisher](https://github.com/wifiphisher/wifiphisher) | Rogue Wi-Fi access point testing | 15.1k | 2026-12 | GPL-3.0 |
+| [gophish/gophish](https://github.com/gophish/gophish) | Phishing simulation campaigns with reports | 14.5k | 2024-09 | Other |
+| [beefproject/beef](https://github.com/beefproject/beef) | Browser Exploitation Framework | 11.2k | 2026-12 | None |
+| [elceef/dnstwist](https://github.com/elceef/dnstwist) | Finds lookalike domains used for phishing | 5.8k | 2025-04 | Apache-2.0 |
+| [drk1wi/Modlishka](https://github.com/drk1wi/Modlishka) | Reverse proxy for phishing tests | 5.5k | 2026-08 | GPL-3.0 |
+| [CrimsonForge-io/king-phisher](https://github.com/CrimsonForge-io/king-phisher) | Phishing simulation campaigns | 2.6k | 2026-08 | BSD-3-Clause |
+| [fin3ss3g0d/evilgophish](https://github.com/fin3ss3g0d/evilgophish) | Evilginx combined with GoPhish | 2.1k | 2024-06 | MIT |
+| [jetmore/swaks](https://github.com/jetmore/swaks) | SMTP testing | 1.4k | 2026-12 | GPL-2.0 |
+| [muraenateam/muraena](https://github.com/muraenateam/muraena) | Reverse proxy for phishing tests | 1.1k | 2026-12 | BSD-3-Clause |
+| [phishingclub/phishingclub](https://github.com/phishingclub/phishingclub) | Phishing simulation and training | 299 | 2026-12 | Other |
+| [dan1t0/gophish-mcp](https://github.com/dan1t0/gophish-mcp) | MCP and scripts for GoPhish campaigns | 22 | 2026-06 | MIT |
+| [cloudsecnetwork/phishintel](https://github.com/cloudsecnetwork/phishintel) | AI-powered phishing simulation for awareness training | 21 | 2026-03 | GPL-3.0 |
 
 ## Reverse engineering
 
@@ -243,7 +273,7 @@ Stars, licenses and dates are from December 30, 2026.
 
 ## Contributing
 
-Open a pull request that adds one tool to the section it fits. Include the link, a short description of what it does, and its license. Tools must be public, use AI or work with an AI agent, and not be archived.
+Open a pull request that adds one tool to the section it fits. Include the link, a short description of what it does, and its license. Tools must be public and not archived. They should use AI or work with an AI agent, or be a well-known classic.
 
 ## License
 
